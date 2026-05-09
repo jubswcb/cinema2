@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(144, 4, 4);
+}
+
+header{
+    background-color: rgb(173, 2, 2);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid rgb(157, 0, 0);
+}
+
+header h1{
+    font-size: 40px;
+    color: rgb(255, 179, 0);
+}
+
+.catalogo{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px;
+    cursor: pointer;
+}
+
+.catalogo a img{
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid rgb(255, 179, 0);
+}
+
+.catalogo a img:hover{
+    transform: scale(1.05);
+    border-color: rgb(255, 115, 0);
+}
+
+.info{
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.info h2{
+    color: rgba(255, 115, 0);
+    margin-bottom: 8px;
+}
+
+.info p{
+    color: #ddd;
+}
+
+
+.filme{
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+.capa{
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+    border: 5px solid rgb(255, 162, 0);
+    display: block;
+    margin: auto;
+}
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.detalhes h1{
+    color: rgb(255, 115, 0);
+    margin-bottom: 10px;
+}
+
+.detalhes p{
+    margin-bottom: 5px;
+    color: rgb(255, 115, 0);
+}
+
+.classificacao{
+    background-color: rgb(255, 115, 0);
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    min-width: 90px;
+    text-align: center;
+}
+
+.horarios{
+    margin-top: 40px;
+}
+
+.horarios h2{
+    margin-bottom: 20px;
+    color: rgb(255, 115, 0);
+}
+.horarios button{
+    background-color: rgb(255, 179, 0);
+    padding: 12px 25px;
+    margin-right: 15px;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.horarios button:hover{
+    background-color: rgb(255, 115, 0);
+    transform: scale(1.05);
+}
+
+.horarios a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+.assentos{
+    padding: 40px;
+    text-align: center;
+}
+
+.assentos h2{
+    margin-bottom: 30px;
+    color: rgb(255, 183, 0)
+}
+
+.fila{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.letra{
+    font-weight: bold;
+    width: 20px;
+}
+
+.seat{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+.livre{
+    background-color: green;
+}
+
+.ocupado {
+    background-color: red;
+}
+
+.legenda{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.item-legenda{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comprar{
+    display: block;
+    margin: 40px auto;
+    padding: 15px 35px;
+    font-size: 18px;
+    background-color: rgb(255, 179, 0);
+    color: white;
+    border: 3px solid rgb(255, 98, 0);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.comprar:hover{
+    background-color: rgb(255, 157, 0);
+    transform: scale(1.05);
+}
+
+.voltar{
+    display: block;
+    margin: 40px auto;
+    padding: 15px 35px;
+    font-size: 18px;
+    background-color: rgb(255, 179, 0);
+    color: white;
+    border: 3px solid rgb(255, 98, 0);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.voltar:hover{
+    background-color: rgb(255, 157, 0);
+    transform: scale(1.05);
+}
+
